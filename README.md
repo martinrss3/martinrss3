@@ -1,6 +1,6 @@
 ### Hey 👋
 
-I'm Martín — a product engineer in Córdoba, Argentina. I build mobile and web
+I'm Martín Russo — a product engineer in Córdoba, Argentina. I build mobile and web
 products, and I'm interested in the overlap between craft and scale: things
 made with care that still reach a lot of people.
 
